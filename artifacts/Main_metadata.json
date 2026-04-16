@@ -1,0 +1,183 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "_account",
+						"type": "address"
+					}
+				],
+				"name": "balanceAccount",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "_client",
+						"type": "address"
+					},
+					{
+						"internalType": "uint256",
+						"name": "_amount",
+						"type": "uint256"
+					}
+				],
+				"name": "buyTokens",
+				"outputs": [],
+				"stateMutability": "payable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "_amount",
+						"type": "uint256"
+					}
+				],
+				"name": "generateTokens",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "getContractAddress",
+				"outputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "getTotalSupply",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "owner",
+				"outputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "_numTokens",
+						"type": "uint256"
+					}
+				],
+				"name": "priceTokens",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"Main.sol": "Main"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"Contracts/ERC20.sol": {
+			"keccak256": "0xa88bb99c4d7a7610aac211a091cc24325d2c333c67aa59d6691db7cbf4734a83",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://65edc6a7e739110bb0f9ea86f192296a5091c4fce73d6cd9fbb3b01288a2e3f0",
+				"dweb:/ipfs/QmdSkh2gZPP2aor1gXNavxQ1jFZM1LPogdM4NeV2TaHB6y"
+			]
+		},
+		"Interfaces/IERC20.sol": {
+			"keccak256": "0xf9bae5e713e4f99d0eb923ac3029f8742bf02ebd5cc441a73a4de805802ae82b",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://f27499c3ccaf82a47cff22721021c6814372e9bafb2a0116b8d78803123a0d61",
+				"dweb:/ipfs/QmPD7bjbcV1iYQEpXyFss3miHhUz2Kv1Mwk5jwVAzuSZNS"
+			]
+		},
+		"Interfaces/IERC20Metadata.sol": {
+			"keccak256": "0x75831d0c60a92f5ba940fe94f05d069e7b8191704f5f75ef9147ec78515cada4",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://1c8a1d2a54483533d2b30a4fd0d55215f1050ad8cc396e7d6706bf138c84b2e9",
+				"dweb:/ipfs/QmaKJnuCwuB69P8GU7f2o9hMen6pk27Df9X58xqYpeg8fk"
+			]
+		},
+		"Main.sol": {
+			"keccak256": "0x72cca525de34ef86a0464d6f00d58f0ce6d8fd29f31de52542b927bbe24cced9",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://79f63eb0117fa1907e7c82d8d502c685c74777920d233b766874dcfdec69c5b1",
+				"dweb:/ipfs/QmVXWd8WrX7YqrwStGf11MLoKkAXNzmqUxbbtsRDfyEG8y"
+			]
+		}
+	},
+	"version": 1
+}
